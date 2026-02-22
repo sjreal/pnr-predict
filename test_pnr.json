@@ -1,0 +1,1642 @@
+[
+    {
+        "date": "Tue Apr 22, 2025",
+        "dep_station": "ADI/Ahmedabad Junction",
+        "dep_time": "23:15",
+        "arr_station": "DOS/Dehri On Sone",
+        "arr_time": "04:13",
+        "distance": "1671 km / 2311 km",
+        "class": "AC 3-tier - 3A",
+        "tot_seats": "Avbl-0101#",
+        "chart_time": "19:15",
+        "train_no": "12941",
+        "train_name": "Parasnath Express (PT)",
+        "pnr": null,
+        "no_of_passengers": 3,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "RAC: RAC:B3:31",
+                "booking_status": "RLWL:2:RL"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "RAC: RAC:B3:31",
+                "booking_status": "RLWL:3:RL"
+            },
+            {
+                "passenger_no": 3,
+                "current_status": "RAC: RAC:B3:23",
+                "booking_status": "RLWL:4:RL"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 1,
+        "p": 0
+    },
+    {
+        "date": "Wed Apr 16, 2025",
+        "dep_station": "CNB/Kanpur Central",
+        "dep_time": "19:35",
+        "arr_station": "ASN/Asansol Junction",
+        "arr_time": "10:10",
+        "distance": "810 km / 2311 km",
+        "class": "AC 2-tier - 2A",
+        "tot_seats": null,
+        "chart_time": "15:45",
+        "train_no": "12941",
+        "train_name": "Parasnath Express (PT)",
+        "pnr": null,
+        "no_of_passengers": 1,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "CAN",
+                "booking_status": "RLWL:7:RL"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 1,
+        "p": 0
+    },
+    {
+        "date": "Tue Apr 15, 2025",
+        "dep_station": "BTD/Botad Junction",
+        "dep_time": "19:06",
+        "arr_station": "KOTA/Kota Junction",
+        "arr_time": "09:00",
+        "distance": "822 km / 2311 km",
+        "class": "AC 3-tier - 3A",
+        "tot_seats": null,
+        "chart_time": "13:45",
+        "train_no": "12941",
+        "train_name": "Parasnath Express (PT)",
+        "pnr": null,
+        "no_of_passengers": 2,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "CAN",
+                "booking_status": "TQWL:25:TQ"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "CAN",
+                "booking_status": "TQWL:26:TQ"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 1,
+        "p": 0
+    },
+    {
+        "date": "Wed Mar 12, 2025",
+        "dep_station": "DHD/Dahod",
+        "dep_time": "03:14",
+        "arr_station": "AUBR/Anugraha Narayan Road",
+        "arr_time": "04:32",
+        "distance": "1451 km / 2311 km",
+        "class": "Sleeper - SL",
+        "tot_seats": null,
+        "chart_time": "19:15",
+        "train_no": "12941",
+        "train_name": "Parasnath Express (PT)",
+        "pnr": null,
+        "no_of_passengers": 1,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "CAN",
+                "booking_status": "RLWL:162:RL"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 1,
+        "p": 0
+    },
+    {
+        "date": "Wed Mar 12, 2025",
+        "dep_station": "KOTA/Kota Junction",
+        "dep_time": "09:10",
+        "arr_station": "DHN/Dhanbad Junction",
+        "arr_time": "08:40",
+        "distance": "1339 km / 2311 km",
+        "class": "AC 2-tier - 2A",
+        "tot_seats": "Avbl-0005#",
+        "chart_time": "13:30",
+        "train_no": "12941",
+        "train_name": "Parasnath Express (PT)",
+        "pnr": null,
+        "no_of_passengers": 3,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "Confirmed: CNF:A2:40",
+                "booking_status": "WL:7:GN"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "Confirmed: CNF:A1:17",
+                "booking_status": "WL:8:GN"
+            },
+            {
+                "passenger_no": 3,
+                "current_status": "Confirmed: CNF:A1:18",
+                "booking_status": "WL:9:GN"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 1,
+        "p": 0
+    },
+    {
+        "date": "Tue Mar 11, 2025",
+        "dep_station": "VG/Viramgam Junction",
+        "dep_time": "21:47",
+        "arr_station": "DHN/Dhanbad Junction",
+        "arr_time": "08:40",
+        "distance": "2020 km / 2311 km",
+        "class": "AC 3-tier - 3A",
+        "tot_seats": "Avbl-0101#",
+        "chart_time": "13:45",
+        "train_no": "12941",
+        "train_name": "Parasnath Express (PT)",
+        "pnr": null,
+        "no_of_passengers": 1,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "Confirmed: CNF:B1:38:UB",
+                "booking_status": "CNF:B1:38:UB:GN"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 1,
+        "p": 0
+    },
+    {
+        "date": "Wed Feb 05, 2025",
+        "dep_station": "CYI/Chhayapuri",
+        "dep_time": "01:15",
+        "arr_station": "PRYJ/Prayagraj Junction (Allahabad)",
+        "arr_time": "22:05",
+        "distance": "1302 km / 2311 km",
+        "class": "AC 2-tier - 2A",
+        "tot_seats": null,
+        "chart_time": "19:15",
+        "train_no": "12941",
+        "train_name": "Parasnath Express (PT)",
+        "pnr": null,
+        "no_of_passengers": 4,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "Cancelled: CAN",
+                "booking_status": "RLWL:32:RL"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "Cancelled: CAN",
+                "booking_status": "RLWL:33:RL"
+            },
+            {
+                "passenger_no": 3,
+                "current_status": "Cancelled: CAN",
+                "booking_status": "RLWL:34:RL"
+            },
+            {
+                "passenger_no": 4,
+                "current_status": "Cancelled: CAN",
+                "booking_status": "RLWL:35:RL"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 1,
+        "p": 0
+    },
+    {
+        "date": "Wed Jan 29, 2025",
+        "dep_station": "PRYJ/Prayagraj Junction (Allahabad)",
+        "dep_time": "22:10",
+        "arr_station": "ASN/Asansol Junction",
+        "arr_time": "10:10",
+        "distance": "615 km / 2311 km",
+        "class": "AC 2-tier - 2A",
+        "tot_seats": null,
+        "chart_time": "11:30",
+        "train_no": "12941",
+        "train_name": "Parasnath Express (PT)",
+        "pnr": null,
+        "no_of_passengers": 6,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "Confirmed: CNF:A1:1",
+                "booking_status": "RLWL:3:RL"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "Confirmed: CNF:A1:2",
+                "booking_status": "RLWL:4:RL"
+            },
+            {
+                "passenger_no": 3,
+                "current_status": "Confirmed: CNF:A1:3",
+                "booking_status": "RLWL:5:RL"
+            },
+            {
+                "passenger_no": 4,
+                "current_status": "Confirmed: CNF:A1:39",
+                "booking_status": "RLWL:6:RL"
+            },
+            {
+                "passenger_no": 5,
+                "current_status": "Confirmed: CNF:A1:15",
+                "booking_status": "RLWL:7:RL"
+            },
+            {
+                "passenger_no": 6,
+                "current_status": "Confirmed: CNF:A1:16",
+                "booking_status": "RLWL:8:RL"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 1,
+        "p": 0
+    },
+    {
+        "date": "Tue Apr 22, 2025",
+        "dep_station": "ADI/Ahmedabad Junction",
+        "dep_time": "23:15",
+        "arr_station": "DOS/Dehri On Sone",
+        "arr_time": "04:13",
+        "distance": "1671 km / 2311 km",
+        "class": "AC 3-tier - 3A",
+        "tot_seats": "Avbl-0101#",
+        "chart_time": "19:15",
+        "train_no": "12941",
+        "train_name": "Parasnath Express (PT)",
+        "pnr": null,
+        "no_of_passengers": 3,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "RAC: RAC:B3:31",
+                "booking_status": "RLWL:2:RL"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "RAC: RAC:B3:31",
+                "booking_status": "RLWL:3:RL"
+            },
+            {
+                "passenger_no": 3,
+                "current_status": "RAC: RAC:B3:23",
+                "booking_status": "RLWL:4:RL"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 1,
+        "p": 1
+    },
+    {
+        "date": "Wed Apr 16, 2025",
+        "dep_station": "CNB/Kanpur Central",
+        "dep_time": "19:35",
+        "arr_station": "ASN/Asansol Junction",
+        "arr_time": "10:10",
+        "distance": "810 km / 2311 km",
+        "class": "AC 2-tier - 2A",
+        "tot_seats": null,
+        "chart_time": "15:45",
+        "train_no": "12941",
+        "train_name": "Parasnath Express (PT)",
+        "pnr": null,
+        "no_of_passengers": 1,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "CAN",
+                "booking_status": "RLWL:7:RL"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 1,
+        "p": 1
+    },
+    {
+        "date": "Tue Apr 15, 2025",
+        "dep_station": "BTD/Botad Junction",
+        "dep_time": "19:06",
+        "arr_station": "KOTA/Kota Junction",
+        "arr_time": "09:00",
+        "distance": "822 km / 2311 km",
+        "class": "AC 3-tier - 3A",
+        "tot_seats": null,
+        "chart_time": "13:45",
+        "train_no": "12941",
+        "train_name": "Parasnath Express (PT)",
+        "pnr": null,
+        "no_of_passengers": 2,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "CAN",
+                "booking_status": "TQWL:25:TQ"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "CAN",
+                "booking_status": "TQWL:26:TQ"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 1,
+        "p": 1
+    },
+    {
+        "date": "Wed Mar 12, 2025",
+        "dep_station": "DHD/Dahod",
+        "dep_time": "03:14",
+        "arr_station": "AUBR/Anugraha Narayan Road",
+        "arr_time": "04:32",
+        "distance": "1451 km / 2311 km",
+        "class": "Sleeper - SL",
+        "tot_seats": null,
+        "chart_time": "19:15",
+        "train_no": "12941",
+        "train_name": "Parasnath Express (PT)",
+        "pnr": null,
+        "no_of_passengers": 1,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "CAN",
+                "booking_status": "RLWL:162:RL"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 1,
+        "p": 1
+    },
+    {
+        "date": "Wed Mar 12, 2025",
+        "dep_station": "KOTA/Kota Junction",
+        "dep_time": "09:10",
+        "arr_station": "DHN/Dhanbad Junction",
+        "arr_time": "08:40",
+        "distance": "1339 km / 2311 km",
+        "class": "AC 2-tier - 2A",
+        "tot_seats": "Avbl-0005#",
+        "chart_time": "13:30",
+        "train_no": "12941",
+        "train_name": "Parasnath Express (PT)",
+        "pnr": null,
+        "no_of_passengers": 3,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "Confirmed: CNF:A2:40",
+                "booking_status": "WL:7:GN"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "Confirmed: CNF:A1:17",
+                "booking_status": "WL:8:GN"
+            },
+            {
+                "passenger_no": 3,
+                "current_status": "Confirmed: CNF:A1:18",
+                "booking_status": "WL:9:GN"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 1,
+        "p": 1
+    },
+    {
+        "date": "Tue Mar 11, 2025",
+        "dep_station": "VG/Viramgam Junction",
+        "dep_time": "21:47",
+        "arr_station": "DHN/Dhanbad Junction",
+        "arr_time": "08:40",
+        "distance": "2020 km / 2311 km",
+        "class": "AC 3-tier - 3A",
+        "tot_seats": "Avbl-0101#",
+        "chart_time": "13:45",
+        "train_no": "12941",
+        "train_name": "Parasnath Express (PT)",
+        "pnr": null,
+        "no_of_passengers": 1,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "Confirmed: CNF:B1:38:UB",
+                "booking_status": "CNF:B1:38:UB:GN"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 1,
+        "p": 1
+    },
+    {
+        "date": "Wed Feb 05, 2025",
+        "dep_station": "CYI/Chhayapuri",
+        "dep_time": "01:15",
+        "arr_station": "PRYJ/Prayagraj Junction (Allahabad)",
+        "arr_time": "22:05",
+        "distance": "1302 km / 2311 km",
+        "class": "AC 2-tier - 2A",
+        "tot_seats": null,
+        "chart_time": "19:15",
+        "train_no": "12941",
+        "train_name": "Parasnath Express (PT)",
+        "pnr": null,
+        "no_of_passengers": 4,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "Cancelled: CAN",
+                "booking_status": "RLWL:32:RL"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "Cancelled: CAN",
+                "booking_status": "RLWL:33:RL"
+            },
+            {
+                "passenger_no": 3,
+                "current_status": "Cancelled: CAN",
+                "booking_status": "RLWL:34:RL"
+            },
+            {
+                "passenger_no": 4,
+                "current_status": "Cancelled: CAN",
+                "booking_status": "RLWL:35:RL"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 1,
+        "p": 1
+    },
+    {
+        "date": "Wed Jan 29, 2025",
+        "dep_station": "PRYJ/Prayagraj Junction (Allahabad)",
+        "dep_time": "22:10",
+        "arr_station": "ASN/Asansol Junction",
+        "arr_time": "10:10",
+        "distance": "615 km / 2311 km",
+        "class": "AC 2-tier - 2A",
+        "tot_seats": null,
+        "chart_time": "11:30",
+        "train_no": "12941",
+        "train_name": "Parasnath Express (PT)",
+        "pnr": null,
+        "no_of_passengers": 6,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "Confirmed: CNF:A1:1",
+                "booking_status": "RLWL:3:RL"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "Confirmed: CNF:A1:2",
+                "booking_status": "RLWL:4:RL"
+            },
+            {
+                "passenger_no": 3,
+                "current_status": "Confirmed: CNF:A1:3",
+                "booking_status": "RLWL:5:RL"
+            },
+            {
+                "passenger_no": 4,
+                "current_status": "Confirmed: CNF:A1:39",
+                "booking_status": "RLWL:6:RL"
+            },
+            {
+                "passenger_no": 5,
+                "current_status": "Confirmed: CNF:A1:15",
+                "booking_status": "RLWL:7:RL"
+            },
+            {
+                "passenger_no": 6,
+                "current_status": "Confirmed: CNF:A1:16",
+                "booking_status": "RLWL:8:RL"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 1,
+        "p": 1
+    },
+    {
+        "date": "Tue Apr 22, 2025",
+        "dep_station": "ADI/Ahmedabad Junction",
+        "dep_time": "23:15",
+        "arr_station": "DOS/Dehri On Sone",
+        "arr_time": "04:13",
+        "distance": "1671 km / 2311 km",
+        "class": "AC 3-tier - 3A",
+        "tot_seats": "Avbl-0101#",
+        "chart_time": "19:15",
+        "train_no": "12941",
+        "train_name": "Parasnath Express (PT)",
+        "pnr": null,
+        "no_of_passengers": 3,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "RAC: RAC:B3:31",
+                "booking_status": "RLWL:2:RL"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "RAC: RAC:B3:31",
+                "booking_status": "RLWL:3:RL"
+            },
+            {
+                "passenger_no": 3,
+                "current_status": "RAC: RAC:B3:23",
+                "booking_status": "RLWL:4:RL"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 1,
+        "p": 2
+    },
+    {
+        "date": "Tue Apr 15, 2025",
+        "dep_station": "BTD/Botad Junction",
+        "dep_time": "19:06",
+        "arr_station": "KOTA/Kota Junction",
+        "arr_time": "09:00",
+        "distance": "822 km / 2311 km",
+        "class": "AC 3-tier - 3A",
+        "tot_seats": null,
+        "chart_time": "13:45",
+        "train_no": "12941",
+        "train_name": "Parasnath Express (PT)",
+        "pnr": null,
+        "no_of_passengers": 2,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "CAN",
+                "booking_status": "TQWL:25:TQ"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "CAN",
+                "booking_status": "TQWL:26:TQ"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 1,
+        "p": 2
+    },
+    {
+        "date": "Wed Mar 12, 2025",
+        "dep_station": "DHD/Dahod",
+        "dep_time": "03:14",
+        "arr_station": "AUBR/Anugraha Narayan Road",
+        "arr_time": "04:32",
+        "distance": "1451 km / 2311 km",
+        "class": "Sleeper - SL",
+        "tot_seats": null,
+        "chart_time": "19:15",
+        "train_no": "12941",
+        "train_name": "Parasnath Express (PT)",
+        "pnr": null,
+        "no_of_passengers": 1,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "CAN",
+                "booking_status": "RLWL:162:RL"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 1,
+        "p": 2
+    },
+    {
+        "date": "Wed Mar 12, 2025",
+        "dep_station": "KOTA/Kota Junction",
+        "dep_time": "09:10",
+        "arr_station": "DHN/Dhanbad Junction",
+        "arr_time": "08:40",
+        "distance": "1339 km / 2311 km",
+        "class": "AC 2-tier - 2A",
+        "tot_seats": "Avbl-0005#",
+        "chart_time": "13:30",
+        "train_no": "12941",
+        "train_name": "Parasnath Express (PT)",
+        "pnr": null,
+        "no_of_passengers": 3,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "Confirmed: CNF:A2:40",
+                "booking_status": "WL:7:GN"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "Confirmed: CNF:A1:17",
+                "booking_status": "WL:8:GN"
+            },
+            {
+                "passenger_no": 3,
+                "current_status": "Confirmed: CNF:A1:18",
+                "booking_status": "WL:9:GN"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 1,
+        "p": 2
+    },
+    {
+        "date": "Tue Mar 11, 2025",
+        "dep_station": "VG/Viramgam Junction",
+        "dep_time": "21:47",
+        "arr_station": "DHN/Dhanbad Junction",
+        "arr_time": "08:40",
+        "distance": "2020 km / 2311 km",
+        "class": "AC 3-tier - 3A",
+        "tot_seats": "Avbl-0101#",
+        "chart_time": "13:45",
+        "train_no": "12941",
+        "train_name": "Parasnath Express (PT)",
+        "pnr": null,
+        "no_of_passengers": 1,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "Confirmed: CNF:B1:38:UB",
+                "booking_status": "CNF:B1:38:UB:GN"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 1,
+        "p": 2
+    },
+    {
+        "date": "Wed Feb 05, 2025",
+        "dep_station": "CYI/Chhayapuri",
+        "dep_time": "01:15",
+        "arr_station": "PRYJ/Prayagraj Junction (Allahabad)",
+        "arr_time": "22:05",
+        "distance": "1302 km / 2311 km",
+        "class": "AC 2-tier - 2A",
+        "tot_seats": null,
+        "chart_time": "19:15",
+        "train_no": "12941",
+        "train_name": "Parasnath Express (PT)",
+        "pnr": null,
+        "no_of_passengers": 4,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "Cancelled: CAN",
+                "booking_status": "RLWL:32:RL"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "Cancelled: CAN",
+                "booking_status": "RLWL:33:RL"
+            },
+            {
+                "passenger_no": 3,
+                "current_status": "Cancelled: CAN",
+                "booking_status": "RLWL:34:RL"
+            },
+            {
+                "passenger_no": 4,
+                "current_status": "Cancelled: CAN",
+                "booking_status": "RLWL:35:RL"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 1,
+        "p": 2
+    },
+    {
+        "date": "Wed Jan 29, 2025",
+        "dep_station": "PRYJ/Prayagraj Junction (Allahabad)",
+        "dep_time": "22:10",
+        "arr_station": "ASN/Asansol Junction",
+        "arr_time": "10:10",
+        "distance": "615 km / 2311 km",
+        "class": "AC 2-tier - 2A",
+        "tot_seats": null,
+        "chart_time": "11:30",
+        "train_no": "12941",
+        "train_name": "Parasnath Express (PT)",
+        "pnr": null,
+        "no_of_passengers": 6,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "Confirmed: CNF:A1:1",
+                "booking_status": "RLWL:3:RL"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "Confirmed: CNF:A1:2",
+                "booking_status": "RLWL:4:RL"
+            },
+            {
+                "passenger_no": 3,
+                "current_status": "Confirmed: CNF:A1:3",
+                "booking_status": "RLWL:5:RL"
+            },
+            {
+                "passenger_no": 4,
+                "current_status": "Confirmed: CNF:A1:39",
+                "booking_status": "RLWL:6:RL"
+            },
+            {
+                "passenger_no": 5,
+                "current_status": "Confirmed: CNF:A1:15",
+                "booking_status": "RLWL:7:RL"
+            },
+            {
+                "passenger_no": 6,
+                "current_status": "Confirmed: CNF:A1:16",
+                "booking_status": "RLWL:8:RL"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 1,
+        "p": 2
+    },
+    {
+        "date": "Fri Feb 14, 2025",
+        "dep_station": "HWH/Howrah Junction",
+        "dep_time": "18:20",
+        "arr_station": "ASN/Asansol Junction",
+        "arr_time": "21:30",
+        "distance": "200 km / 200 km",
+        "class": "2nd Sitting - 2S",
+        "tot_seats": "Avbl-0187#",
+        "chart_time": "14:00",
+        "train_no": "12341",
+        "train_name": "Agnibina Express",
+        "pnr": null,
+        "no_of_passengers": 3,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "Confirmed: CNF:D2:38",
+                "booking_status": "CNF:D2:38:GN"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "Confirmed: CNF:D2:39",
+                "booking_status": "CNF:D2:39:GN"
+            },
+            {
+                "passenger_no": 3,
+                "current_status": "Confirmed: CNF:D2:40",
+                "booking_status": "CNF:D2:40:GN"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 2,
+        "p": 0
+    },
+    {
+        "date": "Thu Jan 23, 2025",
+        "dep_station": "HWH/Howrah Junction",
+        "dep_time": "18:20",
+        "arr_station": "DGR/Durgapur",
+        "arr_time": "20:15",
+        "distance": "158 km / 200 km",
+        "class": "2nd Sitting - 2S",
+        "tot_seats": "Avbl-0211#",
+        "chart_time": "14:00",
+        "train_no": "12341",
+        "train_name": "Agnibina Express",
+        "pnr": null,
+        "no_of_passengers": 2,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "Confirmed: CNF:D1:19",
+                "booking_status": "CNF:D1:19:WS:GN"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "Confirmed: CNF:D1:20",
+                "booking_status": "CNF:D1:20:NC:GN"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 2,
+        "p": 0
+    },
+    {
+        "date": "Sat Jul 06, 2024",
+        "dep_station": "HWH/Howrah Junction",
+        "dep_time": "18:20",
+        "arr_station": "ASN/Asansol Junction",
+        "arr_time": "21:30",
+        "distance": "200 km / 200 km",
+        "class": "Chair Car - CC",
+        "tot_seats": "Avbl-0143#",
+        "chart_time": "14:00",
+        "train_no": "12341",
+        "train_name": "Agnibina Express",
+        "pnr": null,
+        "no_of_passengers": 1,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "Confirmed: CNF:C1:27:NC",
+                "booking_status": "CNF:C1:27:NC:GN"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 2,
+        "p": 0
+    },
+    {
+        "date": "Sun Apr 28, 2024",
+        "dep_station": "HWH/Howrah Junction",
+        "dep_time": "18:20",
+        "arr_station": "DGR/Durgapur",
+        "arr_time": "20:15",
+        "distance": "158 km / 200 km",
+        "class": "Chair Car - CC",
+        "tot_seats": "Avbl-0143#",
+        "chart_time": "14:00",
+        "train_no": "12341",
+        "train_name": "Agnibina Express",
+        "pnr": null,
+        "no_of_passengers": 1,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "Confirmed: CNF:C2:8",
+                "booking_status": "WL:12:GN"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 2,
+        "p": 0
+    },
+    {
+        "date": "Mon Apr 15, 2024",
+        "dep_station": "HWH/Howrah Junction",
+        "dep_time": "18:20",
+        "arr_station": "ASN/Asansol Junction",
+        "arr_time": "21:30",
+        "distance": "200 km / 200 km",
+        "class": "Chair Car - CC",
+        "tot_seats": "Avbl-0143#",
+        "chart_time": "14:00",
+        "train_no": "12341",
+        "train_name": "Agnibina Express",
+        "pnr": null,
+        "no_of_passengers": 2,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "Cancelled: CAN",
+                "booking_status": "CNF:C1:30:WS:GN"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "Cancelled: CAN",
+                "booking_status": "CNF:C1:31:NC:GN"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 2,
+        "p": 0
+    },
+    {
+        "date": "Sat Jan 06, 2024",
+        "dep_station": "HWH/Howrah Junction",
+        "dep_time": "18:20",
+        "arr_station": "BWN/Barddhaman Junction",
+        "arr_time": "19:17",
+        "distance": "94 km / 200 km",
+        "class": "2nd Sitting - 2S",
+        "tot_seats": "Avbl-0187#",
+        "chart_time": "14:00",
+        "train_no": "12341",
+        "train_name": "Agnibina Express",
+        "pnr": null,
+        "no_of_passengers": 2,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "Confirmed: CNF:D4:45",
+                "booking_status": "CNF:D4:45:NC:GN"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "Confirmed: CNF:D4:46",
+                "booking_status": "CNF:D4:46:NC:GN"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 2,
+        "p": 0
+    },
+    {
+        "date": "Sat Jan 06, 2024",
+        "dep_station": "HWH/Howrah Junction",
+        "dep_time": "18:20",
+        "arr_station": "DGR/Durgapur",
+        "arr_time": "20:15",
+        "distance": "158 km / 200 km",
+        "class": "2nd Sitting - 2S",
+        "tot_seats": "Avbl-0211#",
+        "chart_time": "14:00",
+        "train_no": "12341",
+        "train_name": "Agnibina Express",
+        "pnr": null,
+        "no_of_passengers": 2,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "Confirmed: CNF:D4:43",
+                "booking_status": "CNF:D4:43:WS:GN"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "Confirmed: CNF:D4:44",
+                "booking_status": "CNF:D4:44:NC:GN"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 2,
+        "p": 0
+    },
+    {
+        "date": "Wed Oct 18, 2023",
+        "dep_station": "HWH/Howrah Junction",
+        "dep_time": "18:20",
+        "arr_station": "ASN/Asansol Junction",
+        "arr_time": "21:30",
+        "distance": "200 km / 200 km",
+        "class": "Chair Car - CC",
+        "tot_seats": "Avbl-0143#",
+        "chart_time": "14:00",
+        "train_no": "12341",
+        "train_name": "Agnibina Express",
+        "pnr": null,
+        "no_of_passengers": 2,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "Cancelled: CAN",
+                "booking_status": "CNF:C2:74:WS:GN"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "Cancelled: CAN",
+                "booking_status": "CNF:C2:73:NC:GN"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 2,
+        "p": 0
+    },
+    {
+        "date": "Sun Oct 15, 2023",
+        "dep_station": "HWH/Howrah Junction",
+        "dep_time": "18:20",
+        "arr_station": "DGR/Durgapur",
+        "arr_time": "20:15",
+        "distance": "158 km / 200 km",
+        "class": "Chair Car - CC",
+        "tot_seats": "Avbl-0143#",
+        "chart_time": "14:00",
+        "train_no": "12341",
+        "train_name": "Agnibina Express",
+        "pnr": null,
+        "no_of_passengers": 2,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "CAN",
+                "booking_status": "CNF:C2:30:WS:GN"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "CAN",
+                "booking_status": "CNF:C2:31:NC:GN"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 2,
+        "p": 0
+    },
+    {
+        "date": "Sat Sep 02, 2023",
+        "dep_station": "HWH/Howrah Junction",
+        "dep_time": "18:20",
+        "arr_station": "ASN/Asansol Junction",
+        "arr_time": "21:30",
+        "distance": "200 km / 200 km",
+        "class": "Chair Car - CC",
+        "tot_seats": "Avbl-0143#",
+        "chart_time": "14:00",
+        "train_no": "12341",
+        "train_name": "Agnibina Express",
+        "pnr": null,
+        "no_of_passengers": 1,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "Confirmed: CNF:C2:50:WS",
+                "booking_status": "CNF:C2:50:WS:GN"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 2,
+        "p": 0
+    },
+    {
+        "date": "Fri Feb 14, 2025",
+        "dep_station": "HWH/Howrah Junction",
+        "dep_time": "18:20",
+        "arr_station": "ASN/Asansol Junction",
+        "arr_time": "21:30",
+        "distance": "200 km / 200 km",
+        "class": "2nd Sitting - 2S",
+        "tot_seats": "Avbl-0187#",
+        "chart_time": "14:00",
+        "train_no": "12341",
+        "train_name": "Agnibina Express",
+        "pnr": null,
+        "no_of_passengers": 3,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "Confirmed: CNF:D2:38",
+                "booking_status": "CNF:D2:38:GN"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "Confirmed: CNF:D2:39",
+                "booking_status": "CNF:D2:39:GN"
+            },
+            {
+                "passenger_no": 3,
+                "current_status": "Confirmed: CNF:D2:40",
+                "booking_status": "CNF:D2:40:GN"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 2,
+        "p": 1
+    },
+    {
+        "date": "Thu Jan 23, 2025",
+        "dep_station": "HWH/Howrah Junction",
+        "dep_time": "18:20",
+        "arr_station": "DGR/Durgapur",
+        "arr_time": "20:15",
+        "distance": "158 km / 200 km",
+        "class": "2nd Sitting - 2S",
+        "tot_seats": "Avbl-0211#",
+        "chart_time": "14:00",
+        "train_no": "12341",
+        "train_name": "Agnibina Express",
+        "pnr": null,
+        "no_of_passengers": 2,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "Confirmed: CNF:D1:19",
+                "booking_status": "CNF:D1:19:WS:GN"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "Confirmed: CNF:D1:20",
+                "booking_status": "CNF:D1:20:NC:GN"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 2,
+        "p": 1
+    },
+    {
+        "date": "Sat Jul 06, 2024",
+        "dep_station": "HWH/Howrah Junction",
+        "dep_time": "18:20",
+        "arr_station": "ASN/Asansol Junction",
+        "arr_time": "21:30",
+        "distance": "200 km / 200 km",
+        "class": "Chair Car - CC",
+        "tot_seats": "Avbl-0143#",
+        "chart_time": "14:00",
+        "train_no": "12341",
+        "train_name": "Agnibina Express",
+        "pnr": null,
+        "no_of_passengers": 1,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "Confirmed: CNF:C1:27:NC",
+                "booking_status": "CNF:C1:27:NC:GN"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 2,
+        "p": 1
+    },
+    {
+        "date": "Sun Apr 28, 2024",
+        "dep_station": "HWH/Howrah Junction",
+        "dep_time": "18:20",
+        "arr_station": "DGR/Durgapur",
+        "arr_time": "20:15",
+        "distance": "158 km / 200 km",
+        "class": "Chair Car - CC",
+        "tot_seats": "Avbl-0143#",
+        "chart_time": "14:00",
+        "train_no": "12341",
+        "train_name": "Agnibina Express",
+        "pnr": null,
+        "no_of_passengers": 1,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "Confirmed: CNF:C2:8",
+                "booking_status": "WL:12:GN"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 2,
+        "p": 1
+    },
+    {
+        "date": "Mon Apr 15, 2024",
+        "dep_station": "HWH/Howrah Junction",
+        "dep_time": "18:20",
+        "arr_station": "ASN/Asansol Junction",
+        "arr_time": "21:30",
+        "distance": "200 km / 200 km",
+        "class": "Chair Car - CC",
+        "tot_seats": "Avbl-0143#",
+        "chart_time": "14:00",
+        "train_no": "12341",
+        "train_name": "Agnibina Express",
+        "pnr": null,
+        "no_of_passengers": 2,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "Cancelled: CAN",
+                "booking_status": "CNF:C1:30:WS:GN"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "Cancelled: CAN",
+                "booking_status": "CNF:C1:31:NC:GN"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 2,
+        "p": 1
+    },
+    {
+        "date": "Sat Jan 06, 2024",
+        "dep_station": "HWH/Howrah Junction",
+        "dep_time": "18:20",
+        "arr_station": "BWN/Barddhaman Junction",
+        "arr_time": "19:17",
+        "distance": "94 km / 200 km",
+        "class": "2nd Sitting - 2S",
+        "tot_seats": "Avbl-0187#",
+        "chart_time": "14:00",
+        "train_no": "12341",
+        "train_name": "Agnibina Express",
+        "pnr": null,
+        "no_of_passengers": 2,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "Confirmed: CNF:D4:45",
+                "booking_status": "CNF:D4:45:NC:GN"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "Confirmed: CNF:D4:46",
+                "booking_status": "CNF:D4:46:NC:GN"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 2,
+        "p": 1
+    },
+    {
+        "date": "Sat Jan 06, 2024",
+        "dep_station": "HWH/Howrah Junction",
+        "dep_time": "18:20",
+        "arr_station": "DGR/Durgapur",
+        "arr_time": "20:15",
+        "distance": "158 km / 200 km",
+        "class": "2nd Sitting - 2S",
+        "tot_seats": "Avbl-0211#",
+        "chart_time": "14:00",
+        "train_no": "12341",
+        "train_name": "Agnibina Express",
+        "pnr": null,
+        "no_of_passengers": 2,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "Confirmed: CNF:D4:43",
+                "booking_status": "CNF:D4:43:WS:GN"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "Confirmed: CNF:D4:44",
+                "booking_status": "CNF:D4:44:NC:GN"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 2,
+        "p": 1
+    },
+    {
+        "date": "Wed Oct 18, 2023",
+        "dep_station": "HWH/Howrah Junction",
+        "dep_time": "18:20",
+        "arr_station": "ASN/Asansol Junction",
+        "arr_time": "21:30",
+        "distance": "200 km / 200 km",
+        "class": "Chair Car - CC",
+        "tot_seats": "Avbl-0143#",
+        "chart_time": "14:00",
+        "train_no": "12341",
+        "train_name": "Agnibina Express",
+        "pnr": null,
+        "no_of_passengers": 2,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "Cancelled: CAN",
+                "booking_status": "CNF:C2:74:WS:GN"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "Cancelled: CAN",
+                "booking_status": "CNF:C2:73:NC:GN"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 2,
+        "p": 1
+    },
+    {
+        "date": "Sun Oct 15, 2023",
+        "dep_station": "HWH/Howrah Junction",
+        "dep_time": "18:20",
+        "arr_station": "DGR/Durgapur",
+        "arr_time": "20:15",
+        "distance": "158 km / 200 km",
+        "class": "Chair Car - CC",
+        "tot_seats": "Avbl-0143#",
+        "chart_time": "14:00",
+        "train_no": "12341",
+        "train_name": "Agnibina Express",
+        "pnr": null,
+        "no_of_passengers": 2,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "CAN",
+                "booking_status": "CNF:C2:30:WS:GN"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "CAN",
+                "booking_status": "CNF:C2:31:NC:GN"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 2,
+        "p": 1
+    },
+    {
+        "date": "Sat Sep 02, 2023",
+        "dep_station": "HWH/Howrah Junction",
+        "dep_time": "18:20",
+        "arr_station": "ASN/Asansol Junction",
+        "arr_time": "21:30",
+        "distance": "200 km / 200 km",
+        "class": "Chair Car - CC",
+        "tot_seats": "Avbl-0143#",
+        "chart_time": "14:00",
+        "train_no": "12341",
+        "train_name": "Agnibina Express",
+        "pnr": null,
+        "no_of_passengers": 1,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "Confirmed: CNF:C2:50:WS",
+                "booking_status": "CNF:C2:50:WS:GN"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 2,
+        "p": 1
+    },
+    {
+        "date": "Fri Feb 14, 2025",
+        "dep_station": "HWH/Howrah Junction",
+        "dep_time": "18:20",
+        "arr_station": "ASN/Asansol Junction",
+        "arr_time": "21:30",
+        "distance": "200 km / 200 km",
+        "class": "2nd Sitting - 2S",
+        "tot_seats": "Avbl-0187#",
+        "chart_time": "14:00",
+        "train_no": "12341",
+        "train_name": "Agnibina Express",
+        "pnr": null,
+        "no_of_passengers": 3,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "Confirmed: CNF:D2:38",
+                "booking_status": "CNF:D2:38:GN"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "Confirmed: CNF:D2:39",
+                "booking_status": "CNF:D2:39:GN"
+            },
+            {
+                "passenger_no": 3,
+                "current_status": "Confirmed: CNF:D2:40",
+                "booking_status": "CNF:D2:40:GN"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 2,
+        "p": 2
+    },
+    {
+        "date": "Thu Jan 23, 2025",
+        "dep_station": "HWH/Howrah Junction",
+        "dep_time": "18:20",
+        "arr_station": "DGR/Durgapur",
+        "arr_time": "20:15",
+        "distance": "158 km / 200 km",
+        "class": "2nd Sitting - 2S",
+        "tot_seats": "Avbl-0211#",
+        "chart_time": "14:00",
+        "train_no": "12341",
+        "train_name": "Agnibina Express",
+        "pnr": null,
+        "no_of_passengers": 2,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "Confirmed: CNF:D1:19",
+                "booking_status": "CNF:D1:19:WS:GN"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "Confirmed: CNF:D1:20",
+                "booking_status": "CNF:D1:20:NC:GN"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 2,
+        "p": 2
+    },
+    {
+        "date": "Sat Jul 06, 2024",
+        "dep_station": "HWH/Howrah Junction",
+        "dep_time": "18:20",
+        "arr_station": "ASN/Asansol Junction",
+        "arr_time": "21:30",
+        "distance": "200 km / 200 km",
+        "class": "Chair Car - CC",
+        "tot_seats": "Avbl-0143#",
+        "chart_time": "14:00",
+        "train_no": "12341",
+        "train_name": "Agnibina Express",
+        "pnr": null,
+        "no_of_passengers": 1,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "Confirmed: CNF:C1:27:NC",
+                "booking_status": "CNF:C1:27:NC:GN"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 2,
+        "p": 2
+    },
+    {
+        "date": "Sun Apr 28, 2024",
+        "dep_station": "HWH/Howrah Junction",
+        "dep_time": "18:20",
+        "arr_station": "DGR/Durgapur",
+        "arr_time": "20:15",
+        "distance": "158 km / 200 km",
+        "class": "Chair Car - CC",
+        "tot_seats": "Avbl-0143#",
+        "chart_time": "14:00",
+        "train_no": "12341",
+        "train_name": "Agnibina Express",
+        "pnr": null,
+        "no_of_passengers": 1,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "Confirmed: CNF:C2:8",
+                "booking_status": "WL:12:GN"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 2,
+        "p": 2
+    },
+    {
+        "date": "Mon Apr 15, 2024",
+        "dep_station": "HWH/Howrah Junction",
+        "dep_time": "18:20",
+        "arr_station": "ASN/Asansol Junction",
+        "arr_time": "21:30",
+        "distance": "200 km / 200 km",
+        "class": "Chair Car - CC",
+        "tot_seats": "Avbl-0143#",
+        "chart_time": "14:00",
+        "train_no": "12341",
+        "train_name": "Agnibina Express",
+        "pnr": null,
+        "no_of_passengers": 2,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "Cancelled: CAN",
+                "booking_status": "CNF:C1:30:WS:GN"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "Cancelled: CAN",
+                "booking_status": "CNF:C1:31:NC:GN"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 2,
+        "p": 2
+    },
+    {
+        "date": "Sat Jan 06, 2024",
+        "dep_station": "HWH/Howrah Junction",
+        "dep_time": "18:20",
+        "arr_station": "BWN/Barddhaman Junction",
+        "arr_time": "19:17",
+        "distance": "94 km / 200 km",
+        "class": "2nd Sitting - 2S",
+        "tot_seats": "Avbl-0187#",
+        "chart_time": "14:00",
+        "train_no": "12341",
+        "train_name": "Agnibina Express",
+        "pnr": null,
+        "no_of_passengers": 2,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "Confirmed: CNF:D4:45",
+                "booking_status": "CNF:D4:45:NC:GN"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "Confirmed: CNF:D4:46",
+                "booking_status": "CNF:D4:46:NC:GN"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 2,
+        "p": 2
+    },
+    {
+        "date": "Sat Jan 06, 2024",
+        "dep_station": "HWH/Howrah Junction",
+        "dep_time": "18:20",
+        "arr_station": "DGR/Durgapur",
+        "arr_time": "20:15",
+        "distance": "158 km / 200 km",
+        "class": "2nd Sitting - 2S",
+        "tot_seats": "Avbl-0211#",
+        "chart_time": "14:00",
+        "train_no": "12341",
+        "train_name": "Agnibina Express",
+        "pnr": null,
+        "no_of_passengers": 2,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "Confirmed: CNF:D4:43",
+                "booking_status": "CNF:D4:43:WS:GN"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "Confirmed: CNF:D4:44",
+                "booking_status": "CNF:D4:44:NC:GN"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 2,
+        "p": 2
+    },
+    {
+        "date": "Wed Oct 18, 2023",
+        "dep_station": "HWH/Howrah Junction",
+        "dep_time": "18:20",
+        "arr_station": "ASN/Asansol Junction",
+        "arr_time": "21:30",
+        "distance": "200 km / 200 km",
+        "class": "Chair Car - CC",
+        "tot_seats": "Avbl-0143#",
+        "chart_time": "14:00",
+        "train_no": "12341",
+        "train_name": "Agnibina Express",
+        "pnr": null,
+        "no_of_passengers": 2,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "Cancelled: CAN",
+                "booking_status": "CNF:C2:74:WS:GN"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "Cancelled: CAN",
+                "booking_status": "CNF:C2:73:NC:GN"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 2,
+        "p": 2
+    },
+    {
+        "date": "Sun Oct 15, 2023",
+        "dep_station": "HWH/Howrah Junction",
+        "dep_time": "18:20",
+        "arr_station": "DGR/Durgapur",
+        "arr_time": "20:15",
+        "distance": "158 km / 200 km",
+        "class": "Chair Car - CC",
+        "tot_seats": "Avbl-0143#",
+        "chart_time": "14:00",
+        "train_no": "12341",
+        "train_name": "Agnibina Express",
+        "pnr": null,
+        "no_of_passengers": 2,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "CAN",
+                "booking_status": "CNF:C2:30:WS:GN"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "CAN",
+                "booking_status": "CNF:C2:31:NC:GN"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 2,
+        "p": 2
+    },
+    {
+        "date": "Sat Sep 02, 2023",
+        "dep_station": "HWH/Howrah Junction",
+        "dep_time": "18:20",
+        "arr_station": "ASN/Asansol Junction",
+        "arr_time": "21:30",
+        "distance": "200 km / 200 km",
+        "class": "Chair Car - CC",
+        "tot_seats": "Avbl-0143#",
+        "chart_time": "14:00",
+        "train_no": "12341",
+        "train_name": "Agnibina Express",
+        "pnr": null,
+        "no_of_passengers": 1,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "Confirmed: CNF:C2:50:WS",
+                "booking_status": "CNF:C2:50:WS:GN"
+            }
+        ],
+        "is_chart_prepared": true,
+        "t": 2,
+        "p": 2
+    }
+]

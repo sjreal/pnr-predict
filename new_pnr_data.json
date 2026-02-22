@@ -1,0 +1,587 @@
+[
+    {
+        "date": "Sun May 04, 2025",
+        "dep_station": "MMCT/Mumbai Central",
+        "dep_time": "23:10",
+        "arr_station": "JP/Jaipur Junction",
+        "arr_time": "13:40",
+        "distance": "1160 km / 1512 km",
+        "class": "AC 1st Class - 1A",
+        "tot_seats": "Avbl-0016#",
+        "chart_time": "19:05",
+        "train_no": "12239",
+        "train_name": "Mumbai Central - Hisar Duronto Express",
+        "pnr": "823-xxxxxxx",
+        "no_of_passengers": 1,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "WL:10",
+                "booking_status": "WL:30:GN"
+            }
+        ],
+        "is_chart_prepared": false
+    },
+    {
+        "date": "Sun May 25, 2025",
+        "dep_station": "LTT/Mumbai LTT",
+        "dep_time": "15:45",
+        "arr_station": "LKO/Lucknow Charbagh NR",
+        "arr_time": "14:40",
+        "distance": "1407 km / 1546 km",
+        "class": "Sleeper - SL",
+        "tot_seats": "Avbl-0247#",
+        "chart_time": "11:45",
+        "train_no": "12143",
+        "train_name": "Mumbai LTT - Sultanpur SF Express (PT)",
+        "pnr": "853-xxxxxxx",
+        "no_of_passengers": 1,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "PQWL:58",
+                "booking_status": "PQWL:114:PQ"
+            }
+        ],
+        "is_chart_prepared": false
+    },
+    {
+        "date": "Mon Jun 09, 2025",
+        "dep_station": "LKO/Lucknow Charbagh NR",
+        "dep_time": "20:15",
+        "arr_station": "DHN/Dhanbad Junction",
+        "arr_time": "07:15",
+        "distance": "722 km / 1834 km",
+        "class": "AC 3-tier - 3A",
+        "tot_seats": "Avbl-0032#",
+        "chart_time": "16:15",
+        "train_no": "12358",
+        "train_name": "Durgiana Express",
+        "pnr": "293-xxxxxxx",
+        "no_of_passengers": 1,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "RLWL:21",
+                "booking_status": "RLWL:23:RL"
+            }
+        ],
+        "is_chart_prepared": false
+    },
+    {
+        "date": "Mon May 05, 2025",
+        "dep_station": "ANVT/Anand Vihar Terminal",
+        "dep_time": "07:40",
+        "arr_station": "KYQ/Kamakhya Junction",
+        "arr_time": "16:15",
+        "distance": "1856 km / 1856 km",
+        "class": "Sleeper - SL",
+        "tot_seats": "Avbl-0254#",
+        "chart_time": "03:40",
+        "train_no": "12506",
+        "train_name": "North East Express",
+        "pnr": "293-xxxxxxx",
+        "no_of_passengers": 1,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "TQWL:30",
+                "booking_status": "TQWL:56:TQ"
+            }
+        ],
+        "is_chart_prepared": false
+    },
+    {
+        "date": "Tue May 06, 2025",
+        "dep_station": "NDLS/New Delhi",
+        "dep_time": "16:20",
+        "arr_station": "MXN/Mariani Junction",
+        "arr_time": "02:20",
+        "distance": "2234 km / 2432 km",
+        "class": "AC 3-tier - 3A",
+        "tot_seats": "Avbl-0250#",
+        "chart_time": "12:20",
+        "train_no": "12424",
+        "train_name": "New Delhi - Dibrugarh Rajdhani Express",
+        "pnr": "223-xxxxxxx",
+        "no_of_passengers": 1,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "WL:33",
+                "booking_status": "WL:110:GN"
+            }
+        ],
+        "is_chart_prepared": false
+    },
+    {
+        "date": "Tue May 06, 2025",
+        "dep_station": "BTT/Bhatni Junction",
+        "dep_time": "10:15",
+        "arr_station": "HJP/Hajipur Junction",
+        "arr_time": "15:50",
+        "distance": "169 km / 1195 km",
+        "class": "AC Economy 3-tier - 3E",
+        "tot_seats": null,
+        "chart_time": "19:45",
+        "train_no": "14006",
+        "train_name": "Lichchavi Express",
+        "pnr": "233-xxxxxxx",
+        "no_of_passengers": 2,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "RLWL:6",
+                "booking_status": "RLWL:8:RL"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "RLWL:7",
+                "booking_status": "RLWL:9:RL"
+            }
+        ],
+        "is_chart_prepared": false
+    },
+    {
+        "date": "Mon May 05, 2025",
+        "dep_station": "ST/Surat",
+        "dep_time": "08:58",
+        "arr_station": "GNC/Gandhinagar Capital",
+        "arr_time": "12:25",
+        "distance": "259 km / 522 km",
+        "class": "Chair Car - CC",
+        "tot_seats": null,
+        "chart_time": "21:15",
+        "train_no": "20901",
+        "train_name": "Mumbai Central - Gandhinagar Capital Vande Bharat Express",
+        "pnr": "853-xxxxxxx",
+        "no_of_passengers": 1,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "RLWL:15",
+                "booking_status": "RLWL:50:RL"
+            }
+        ],
+        "is_chart_prepared": false
+    },
+    {
+        "date": "Mon May 05, 2025",
+        "dep_station": "TNA/Thane",
+        "dep_time": "07:00",
+        "arr_station": "LRD/Lar Road",
+        "arr_time": "16:29",
+        "distance": "1601 km / 1707 km",
+        "class": "AC 3-tier - 3A",
+        "tot_seats": null,
+        "chart_time": "22:20",
+        "train_no": "15017",
+        "train_name": "Kashi Express (PT)",
+        "pnr": "863-xxxxxxx",
+        "no_of_passengers": 1,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "TQWL:66",
+                "booking_status": "TQWL:111:TQ"
+            }
+        ],
+        "is_chart_prepared": false
+    },
+    {
+        "date": "Mon May 12, 2025",
+        "dep_station": "PURI/Puri",
+        "dep_time": "11:00",
+        "arr_station": "MDN/Medinipur (Midnapore)",
+        "arr_time": "18:08",
+        "distance": "398 km / 1784 km",
+        "class": "AC 3-tier - 3A",
+        "tot_seats": "Avbl-0129#",
+        "chart_time": "07:00",
+        "train_no": "12815",
+        "train_name": "Nandan Kanan Express (PT)",
+        "pnr": "665-xxxxxxx",
+        "no_of_passengers": 3,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "WL:87",
+                "booking_status": "WL:123:GN"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "WL:88",
+                "booking_status": "WL:124:GN"
+            },
+            {
+                "passenger_no": 3,
+                "current_status": "WL:89",
+                "booking_status": "WL:125:GN"
+            }
+        ],
+        "is_chart_prepared": false
+    },
+    {
+        "date": "Mon May 05, 2025",
+        "dep_station": "CLT/Kozhikode Main (Calicut)",
+        "dep_time": "19:30",
+        "arr_station": "YPR/Yesvantpur Junction",
+        "arr_time": "07:50",
+        "distance": "571 km / 660 km",
+        "class": "AC 1st Class - 1A",
+        "tot_seats": null,
+        "chart_time": "15:30",
+        "train_no": "16528",
+        "train_name": "Kannur - Yesvantpur Express (PT)",
+        "pnr": "453-xxxxxxx",
+        "no_of_passengers": 3,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "RLWL:2",
+                "booking_status": "RLWL:4:RL"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "RLWL:3",
+                "booking_status": "RLWL:5:RL"
+            },
+            {
+                "passenger_no": 3,
+                "current_status": "RLWL:4",
+                "booking_status": "RLWL:6:RL"
+            }
+        ],
+        "is_chart_prepared": false
+    },
+    {
+        "date": "Thu May 15, 2025",
+        "dep_station": "CDG/Chandigarh Junction",
+        "dep_time": "17:15",
+        "arr_station": "LJN/Lucknow Junction NER",
+        "arr_time": "09:10",
+        "distance": "702 km / 702 km",
+        "class": "AC Economy 3-tier - 3E",
+        "tot_seats": null,
+        "chart_time": "13:10",
+        "train_no": "15012",
+        "train_name": "Chandigarh - Lucknow Jn. Express",
+        "pnr": "266-xxxxxxx",
+        "no_of_passengers": 1,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "RAC: RAC:9",
+                "booking_status": "RAC:14:GN"
+            }
+        ],
+        "is_chart_prepared": false
+    },
+    {
+        "date": "Sun May 04, 2025",
+        "dep_station": "MDU/Madurai Junction",
+        "dep_time": "23:50",
+        "arr_station": "HSRA/Hosur",
+        "arr_time": "07:03",
+        "distance": "380 km / 661 km",
+        "class": "Sleeper - SL",
+        "tot_seats": "Avbl-0098#",
+        "chart_time": "19:50",
+        "train_no": "17236",
+        "train_name": "Nagercoil - SMVT Bengaluru Express (PT)",
+        "pnr": "483-xxxxxxx",
+        "no_of_passengers": 2,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "RLWL:2",
+                "booking_status": "RLWL:39:RL"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "RLWL:3",
+                "booking_status": "RLWL:40:RL"
+            }
+        ],
+        "is_chart_prepared": false
+    },
+    {
+        "date": "Wed May 28, 2025",
+        "dep_station": "PNVL/Panvel Junction",
+        "dep_time": "13:25",
+        "arr_station": "ADI/Ahmedabad Junction",
+        "arr_time": "22:35",
+        "distance": "509 km / 2432 km",
+        "class": "AC 3-tier - 3A",
+        "tot_seats": "Avbl-0008#",
+        "chart_time": "20:00",
+        "train_no": "19577",
+        "train_name": "Tirunelveli - Jamnagar Express (PT)",
+        "pnr": "431-xxxxxxx",
+        "no_of_passengers": 6,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "RLWL:8",
+                "booking_status": "RLWL:8:RL"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "RLWL:9",
+                "booking_status": "RLWL:9:RL"
+            },
+            {
+                "passenger_no": 3,
+                "current_status": "RLWL:10",
+                "booking_status": "RLWL:10:RL"
+            },
+            {
+                "passenger_no": 4,
+                "current_status": "RLWL:11",
+                "booking_status": "RLWL:11:RL"
+            },
+            {
+                "passenger_no": 5,
+                "current_status": "RLWL:12",
+                "booking_status": "RLWL:12:RL"
+            },
+            {
+                "passenger_no": 6,
+                "current_status": "RLWL:13",
+                "booking_status": "RLWL:13:RL"
+            }
+        ],
+        "is_chart_prepared": false
+    },
+    {
+        "date": "Mon May 05, 2025",
+        "dep_station": "LTT/Mumbai LTT",
+        "dep_time": "06:35",
+        "arr_station": "BSB/Varanasi Junction",
+        "arr_time": "13:00",
+        "distance": "1476 km / 1707 km",
+        "class": "AC 2-tier - 2A",
+        "tot_seats": "Avbl-0021#",
+        "chart_time": "22:15",
+        "train_no": "15017",
+        "train_name": "Kashi Express (PT)",
+        "pnr": "833-xxxxxxx",
+        "no_of_passengers": 5,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "PQWL:3",
+                "booking_status": "PQWL:19:PQ"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "PQWL:4",
+                "booking_status": "PQWL:20:PQ"
+            },
+            {
+                "passenger_no": 3,
+                "current_status": "PQWL:5",
+                "booking_status": "PQWL:21:PQ"
+            },
+            {
+                "passenger_no": 4,
+                "current_status": "PQWL:6",
+                "booking_status": "PQWL:22:PQ"
+            },
+            {
+                "passenger_no": 5,
+                "current_status": "PQWL:7",
+                "booking_status": "PQWL:23:PQ"
+            }
+        ],
+        "is_chart_prepared": false
+    },
+    {
+        "date": "Tue May 06, 2025",
+        "dep_station": "YPR/Yesvantpur Junction",
+        "dep_time": "14:45",
+        "arr_station": "KCG/Kacheguda",
+        "arr_time": "23:00",
+        "distance": "612 km / 612 km",
+        "class": "Chair Car - CC",
+        "tot_seats": null,
+        "chart_time": "10:45",
+        "train_no": "20704",
+        "train_name": "Yesvantpur - Kacheguda Vande Bharat Express",
+        "pnr": "421-xxxxxxx",
+        "no_of_passengers": 2,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "WL:1",
+                "booking_status": "WL:17:GN"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "WL:2",
+                "booking_status": "WL:18:GN"
+            }
+        ],
+        "is_chart_prepared": false
+    },
+    {
+        "date": "Thu May 08, 2025",
+        "dep_station": "AWB/Aurangabad",
+        "dep_time": "14:05",
+        "arr_station": "NED/Hazur Sahib Nanded",
+        "arr_time": "18:05",
+        "distance": "236 km / 1076 km",
+        "class": "AC 3-tier - 3A",
+        "tot_seats": "Avbl-0028#",
+        "chart_time": "09:00",
+        "train_no": "12788",
+        "train_name": "Nagarsol - Narasapur Superfast Express (Via Warangal)",
+        "pnr": "431-xxxxxxx",
+        "no_of_passengers": 1,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "WL:17",
+                "booking_status": "WL:33:GN"
+            }
+        ],
+        "is_chart_prepared": false
+    },
+    {
+        "date": "Mon May 26, 2025",
+        "dep_station": "THVM/Thivim",
+        "dep_time": "10:46",
+        "arr_station": "BSR/Vasai Road",
+        "arr_time": "19:35",
+        "distance": "531 km / 1909 km",
+        "class": "AC 1st Class - 1A",
+        "tot_seats": "Avbl-0014#",
+        "chart_time": "22:15",
+        "train_no": "22413",
+        "train_name": "Madgaon - Hazrat Nizamuddin Rajdhani Express",
+        "pnr": "823-xxxxxxx",
+        "no_of_passengers": 2,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "PQWL:5",
+                "booking_status": "PQWL:5:PQ"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "PQWL:6",
+                "booking_status": "PQWL:6:PQ"
+            }
+        ],
+        "is_chart_prepared": false
+    },
+    {
+        "date": "Mon May 05, 2025",
+        "dep_station": "PBE/Pilibhit Junction",
+        "dep_time": "19:27",
+        "arr_station": "DEC/Delhi Cantt.",
+        "arr_time": "04:26",
+        "distance": "346 km / 779 km",
+        "class": "Sleeper - SL",
+        "tot_seats": null,
+        "chart_time": null,
+        "train_no": "15092",
+        "train_name": "Tanakpur - Daurai (Ajmer) Express",
+        "pnr": "233-xxxxxxx",
+        "no_of_passengers": 2,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "PQWL:40",
+                "booking_status": "PQWL:68:PQ"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "PQWL:41",
+                "booking_status": "PQWL:69:PQ"
+            }
+        ],
+        "is_chart_prepared": false
+    },
+    {
+        "date": "Thu May 22, 2025",
+        "dep_station": "NJP/New Jalpaiguri Junction",
+        "dep_time": "13:15",
+        "arr_station": "NDLS/New Delhi",
+        "arr_time": "10:30",
+        "distance": "1468 km / 2432 km",
+        "class": "AC 3-tier - 3A",
+        "tot_seats": "Avbl-0140#",
+        "chart_time": "09:15",
+        "train_no": "12423",
+        "train_name": "Dibrugarh - New Delhi Rajdhani Express (PT)",
+        "pnr": "655-xxxxxxx",
+        "no_of_passengers": 4,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "Confirmed: CNF",
+                "booking_status": "CNF:B2:20:LB:DP"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "Confirmed: CNF",
+                "booking_status": "CNF:B2:22:UB:DP"
+            },
+            {
+                "passenger_no": 3,
+                "current_status": "DPWL:1",
+                "booking_status": "DPWL:1:DP"
+            },
+            {
+                "passenger_no": 4,
+                "current_status": "DPWL:2",
+                "booking_status": "DPWL:2:DP"
+            }
+        ],
+        "is_chart_prepared": false
+    },
+    {
+        "date": "Mon May 05, 2025",
+        "dep_station": "TNA/Thane",
+        "dep_time": "23:48",
+        "arr_station": "PERN/Pernem",
+        "arr_time": "07:56",
+        "distance": "490 km / 581 km",
+        "class": "AC 3-tier - 3A",
+        "tot_seats": "Avbl-0104#",
+        "chart_time": "19:00",
+        "train_no": "20111",
+        "train_name": "Konkan Kanya SF Express (PT)",
+        "pnr": "853-xxxxxxx",
+        "no_of_passengers": 5,
+        "passengers": [
+            {
+                "passenger_no": 1,
+                "current_status": "Cancelled: CAN",
+                "booking_status": "WL:96:GN"
+            },
+            {
+                "passenger_no": 2,
+                "current_status": "WL:15",
+                "booking_status": "WL:97:GN"
+            },
+            {
+                "passenger_no": 3,
+                "current_status": "WL:16",
+                "booking_status": "WL:98:GN"
+            },
+            {
+                "passenger_no": 4,
+                "current_status": "Cancelled: CAN",
+                "booking_status": "WL:99:GN"
+            },
+            {
+                "passenger_no": 5,
+                "current_status": "WL:17",
+                "booking_status": "WL:100:GN"
+            }
+        ],
+        "is_chart_prepared": false
+    }
+]

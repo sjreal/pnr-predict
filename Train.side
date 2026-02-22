@@ -1,0 +1,112 @@
+{
+  "id": "b71c5af2-df9a-4374-ac35-9f29a44d40d5",
+  "version": "2.0",
+  "name": "Train",
+  "url": "https://indiarailinfo.com",
+  "tests": [{
+    "id": "342fe084-ccea-4dd7-b779-e1fbc31155b7",
+    "name": "Get_train_data",
+    "commands": [{
+      "id": "4055b173-8cac-4cf8-aafb-0698672dd636",
+      "comment": "",
+      "command": "open",
+      "target": "/pnr",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "cb67815d-6fc5-43d6-84fd-bcc523de66ae",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Advanced Search",
+      "targets": [
+        ["linkText=Advanced Search", "linkText"],
+        ["css=td > .redColor", "css:finder"],
+        ["xpath=//a[contains(text(),'Advanced Search')]", "xpath:link"],
+        ["xpath=//a[@onclick='expandAdv(false);']", "xpath:attributes"],
+        ["xpath=//div[@id='MainBody']/div[2]/div/div/table/tbody/tr/td[3]/a", "xpath:idRelative"],
+        ["xpath=(//a[contains(@href, 'javascript:void(0);')])[2]", "xpath:href"],
+        ["xpath=//td[3]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Advanced Search')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "dbbd9334-ad59-4a46-8edf-c91c366585fe",
+      "comment": "",
+      "command": "click",
+      "target": "id=TrainIDBox",
+      "targets": [
+        ["id=TrainIDBox", "id"],
+        ["name=TrainIDBox", "name"],
+        ["css=#TrainIDBox", "css:finder"],
+        ["xpath=//input[@id='TrainIDBox']", "xpath:attributes"],
+        ["xpath=//div[@id='ChgSrhDiv']/table/tbody/tr[4]/td[2]/div/input", "xpath:idRelative"],
+        ["xpath=//tr[4]/td[2]/div/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "e3ba9695-64be-4bf9-8af3-7ad74ef5e17e",
+      "comment": "",
+      "command": "type",
+      "target": "id=TrainIDBox",
+      "targets": [
+        ["id=TrainIDBox", "id"],
+        ["name=TrainIDBox", "name"],
+        ["css=#TrainIDBox", "css:finder"],
+        ["xpath=//input[@id='TrainIDBox']", "xpath:attributes"],
+        ["xpath=//div[@id='ChgSrhDiv']/table/tbody/tr[4]/td[2]/div/input", "xpath:idRelative"],
+        ["xpath=//tr[4]/td[2]/div/input", "xpath:position"]
+      ],
+      "value": "12262"
+    }, {
+      "id": "6b3d3ff4-dad8-4617-bbe4-13623a2170f0",
+      "comment": "",
+      "command": "sendKeys",
+      "target": "id=TrainIDBox",
+      "targets": [
+        ["id=TrainIDBox", "id"],
+        ["name=TrainIDBox", "name"],
+        ["css=#TrainIDBox", "css:finder"],
+        ["xpath=//input[@id='TrainIDBox']", "xpath:attributes"],
+        ["xpath=//div[@id='ChgSrhDiv']/table/tbody/tr[4]/td[2]/div/input", "xpath:idRelative"],
+        ["xpath=//tr[4]/td[2]/div/input", "xpath:position"]
+      ],
+      "value": "${KEY_DOWN}"
+    }, {
+      "id": "98dee630-1075-4a02-9fe2-8924523066f1",
+      "comment": "",
+      "command": "sendKeys",
+      "target": "id=TrainIDBox",
+      "targets": [
+        ["id=TrainIDBox", "id"],
+        ["name=TrainIDBox", "name"],
+        ["css=#TrainIDBox", "css:finder"],
+        ["xpath=//input[@id='TrainIDBox']", "xpath:attributes"],
+        ["xpath=//div[@id='ChgSrhDiv']/table/tbody/tr[4]/td[2]/div/input", "xpath:idRelative"],
+        ["xpath=//tr[4]/td[2]/div/input", "xpath:position"]
+      ],
+      "value": "${KEY_ENTER}"
+    }, {
+      "id": "f903316d-1f5e-4e65-a84c-98c1f1cd33d0",
+      "comment": "",
+      "command": "click",
+      "target": "css=.stntrnbtnboth",
+      "targets": [
+        ["css=.stntrnbtnboth", "css:finder"],
+        ["xpath=//div[@onclick='javascript:pnrSearchOnClick();']", "xpath:attributes"],
+        ["xpath=//div[@id='ChgSrhDiv']/div[2]", "xpath:idRelative"],
+        ["xpath=//div[2]/div[2]", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "c076c2cc-6fa6-4c10-9b79-485c661955dc",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["342fe084-ccea-4dd7-b779-e1fbc31155b7"]
+  }],
+  "urls": ["https://indiarailinfo.com/"],
+  "plugins": []
+}
